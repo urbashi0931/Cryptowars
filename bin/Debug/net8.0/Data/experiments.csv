@@ -1,0 +1,9 @@
+﻿timestamp,experiment,hash_bits,max_attempts,trials,success_rate,extra
+2026-12-31T11:07:57.2919246+00:00,"birthday",4,1,2300,0,""
+2026-12-31T11:08:11.7002663+00:00,"birthday",4,5000,3400,1,"5.71"
+2026-12-31T11:08:33.5718532+00:00,"birthday",4,2678,3456,1,"5.70"
+2026-12-31T11:08:55.0375730+00:00,"signature_impostor",2048,2,1,0,"accused=Charlie;fraudulent_claim=Mallory;actual_signer=Bob;xp=0"
+2026-12-31T11:09:13.0621355+00:00,"signature_impostor",2048,1,1,1,"accused=Bob;fraudulent_claim=Bob;actual_signer=Charlie;xp=250"
+2026-12-31T11:10:00.7524395+00:00,"blockchain_puzzle",256,5,1,1,"blocks=5;round_xp=100"
+2026-12-31T11:10:22.5560771+00:00,"blockchain_efficient_mining",256,235,1,1,"target_percent=70;minimum=308;attempts_used=91;budget_correct=False;mining_success=True;round_xp=0"
+2026-12-31T11:10:47.6803367+00:00,"lab_birthday",4,3000,367,1,"5.52"

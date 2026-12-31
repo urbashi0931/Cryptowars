@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\CryptoWars_SinglePlayer\CryptoWars\bin\Debug\net8.0\CryptoWars.exe
+C:\Users\Admin\Desktop\CryptoWars_SinglePlayer\CryptoWars\bin\Debug\net8.0\CryptoWars.deps.json
+C:\Users\Admin\Desktop\CryptoWars_SinglePlayer\CryptoWars\bin\Debug\net8.0\CryptoWars.runtimeconfig.json
+C:\Users\Admin\Desktop\CryptoWars_SinglePlayer\CryptoWars\bin\Debug\net8.0\CryptoWars.dll
+C:\Users\Admin\Desktop\CryptoWars_SinglePlayer\CryptoWars\bin\Debug\net8.0\CryptoWars.pdb
+C:\Users\Admin\Desktop\CryptoWars_SinglePlayer\CryptoWars\obj\Debug\net8.0\CryptoWars.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\CryptoWars_SinglePlayer\CryptoWars\obj\Debug\net8.0\CryptoWars.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\CryptoWars_SinglePlayer\CryptoWars\obj\Debug\net8.0\CryptoWars.AssemblyInfo.cs
+C:\Users\Admin\Desktop\CryptoWars_SinglePlayer\CryptoWars\obj\Debug\net8.0\CryptoWars.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\CryptoWars_SinglePlayer\CryptoWars\obj\Debug\net8.0\CryptoWars.dll
+C:\Users\Admin\Desktop\CryptoWars_SinglePlayer\CryptoWars\obj\Debug\net8.0\refint\CryptoWars.dll
+C:\Users\Admin\Desktop\CryptoWars_SinglePlayer\CryptoWars\obj\Debug\net8.0\CryptoWars.pdb
+C:\Users\Admin\Desktop\CryptoWars_SinglePlayer\CryptoWars\obj\Debug\net8.0\CryptoWars.genruntimeconfig.cache
+C:\Users\Admin\Desktop\CryptoWars_SinglePlayer\CryptoWars\obj\Debug\net8.0\ref\CryptoWars.dll
